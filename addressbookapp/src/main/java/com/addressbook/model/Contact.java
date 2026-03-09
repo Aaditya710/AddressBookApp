@@ -1,7 +1,6 @@
 package com.addressbook.model;
 
 public class Contact {
-
     String firstName;
     String lastName;
     String address;
@@ -11,10 +10,7 @@ public class Contact {
     String phoneNumber;
     String email;
 
-    public Contact(String firstName, String lastName, String address,
-                   String city, String state, String zip,
-                   String phoneNumber, String email) {
-
+    public Contact(String firstName , String lastName , String address , String city , String state , String zip , String phoneNumber , String email){
         this.firstName = firstName;
         this.lastName = lastName;
         this.address = address;
@@ -25,13 +21,26 @@ public class Contact {
         this.email = email;
     }
 
-    public void display() {
+    public Contact(String newName, String newPhone, String newEmail) {
+        this.firstName = newName;
+        this.phoneNumber = newPhone;
+        this.email = newEmail;
+    }
 
-        System.out.println(firstName + " " + lastName);
-        System.out.println(address + ", " + city);
-        System.out.println(state + " " + zip);
-        System.out.println(phoneNumber);
-        System.out.println(email);
+    public void display(){
+        System.out.println(firstName + " " + lastName + " " + address + " "
+                + city + " " + state + " " + zip + " " + phoneNumber + " " + email);
+    }
 
+    public String getFirstName(){
+        return firstName;
+    }
+
+    public String getLastName(){
+        return  lastName;
+    }
+
+    public String getName() {
+        return firstName;
     }
 }

@@ -12,4 +12,5 @@ public class AddressbookappApplication {
 		SpringApplication.run(AddressbookappApplication.class, args);
 	}
 
+	
 }
